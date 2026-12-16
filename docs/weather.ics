@@ -5,82 +5,83 @@ X-WR-CALNAME:Weather & AQI — Pittsburgh, PA
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Slight rain\, 56°/36°F • AQI 26 (Good)
+SUMMARY:Pittsburgh\, PA: Moderate rain\, 57°/35°F • AQI 28 (Good)
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-15-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Slight rain\nHigh: 56°F   Low: 36°F\nChance of p
- recipitation: 45%\nMax wind: 9 mph\nAir Quality Index (US AQI\, daily max)
- : 26 — Good
+DESCRIPTION:Conditions: Moderate rain\nHigh: 57°F   Low: 35°F\nChance of
+  precipitation: 71%\nMax wind: 9 mph\nAir Quality Index (US AQI\, daily ma
+ x): 28 — Good
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Overcast\, 37°/32°F • AQI 51 (Moderate)
+SUMMARY:Pittsburgh\, PA: Slight snow fall\, 36°/31°F • AQI 51 (Moderat
+ e)
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-16-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Overcast\nHigh: 37°F   Low: 32°F\nChance of prec
- ipitation: 39%\nMax wind: 14 mph\nAir Quality Index (US AQI\, daily max): 
- 51 — Moderate
+DESCRIPTION:Conditions: Slight snow fall\nHigh: 36°F   Low: 31°F\nChance
+  of precipitation: 50%\nMax wind: 14 mph\nAir Quality Index (US AQI\, dail
+ y max): 51 — Moderate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Slight snow fall\, 42°/31°F • AQI 66 (Moderat
+SUMMARY:Pittsburgh\, PA: Slight snow fall\, 42°/31°F • AQI 65 (Moderat
  e)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-17-Pittsburgh-PA@weather-aqi-ics
 DESCRIPTION:Conditions: Slight snow fall\nHigh: 42°F   Low: 31°F\nChance
-  of precipitation: 11%\nMax wind: 9 mph\nAir Quality Index (US AQI\, daily
-  max): 66 — Moderate
+  of precipitation: 30%\nMax wind: 8 mph\nAir Quality Index (US AQI\, daily
+  max): 65 — Moderate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Slight snow showers\, 38°/35°F • AQI 65 (Mode
+SUMMARY:Pittsburgh\, PA: Slight snow showers\, 37°/32°F • AQI 65 (Mode
  rate)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-18-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Slight snow showers\nHigh: 38°F   Low: 35°F\nCha
- nce of precipitation: 27%\nMax wind: 8 mph\nAir Quality Index (US AQI\, da
- ily max): 65 — Moderate
+DESCRIPTION:Conditions: Slight snow showers\nHigh: 37°F   Low: 32°F\nCha
+ nce of precipitation: 30%\nMax wind: 10 mph\nAir Quality Index (US AQI\, d
+ aily max): 65 — Moderate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Overcast\, 39°/32°F • AQI 28 (Good)
+SUMMARY:Pittsburgh\, PA: Overcast\, 37°/30°F • AQI 49 (Good)
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-19-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Overcast\nHigh: 39°F   Low: 32°F\nChance of prec
- ipitation: 1%\nMax wind: 5 mph\nAir Quality Index (US AQI\, daily max): 28
+DESCRIPTION:Conditions: Overcast\nHigh: 37°F   Low: 30°F\nChance of prec
+ ipitation: 0%\nMax wind: 6 mph\nAir Quality Index (US AQI\, daily max): 49
   — Good
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Slight snow fall\, 40°/31°F
+SUMMARY:Pittsburgh\, PA: Overcast\, 42°/31°F • AQI 32 (Good)
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-20-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Slight snow fall\nHigh: 40°F   Low: 31°F\nChance
-  of precipitation: 11%\nMax wind: 12 mph\nAir Quality Index: not available
-  for this day
+DESCRIPTION:Conditions: Overcast\nHigh: 42°F   Low: 31°F\nChance of prec
+ ipitation: 9%\nMax wind: 12 mph\nAir Quality Index (US AQI\, daily max): 3
+ 2 — Good
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pittsburgh\, PA: Slight snow fall\, 39°/31°F
+SUMMARY:Pittsburgh\, PA: Overcast\, 47°/36°F
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261215T080828Z
+DTSTAMP:20261216T045405Z
 UID:2026-12-21-Pittsburgh-PA@weather-aqi-ics
-DESCRIPTION:Conditions: Slight snow fall\nHigh: 39°F   Low: 31°F\nChance
-  of precipitation: 11%\nMax wind: 13 mph\nAir Quality Index: not available
-  for this day
+DESCRIPTION:Conditions: Overcast\nHigh: 47°F   Low: 36°F\nChance of prec
+ ipitation: 7%\nMax wind: 12 mph\nAir Quality Index: not available for this
+  day
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
